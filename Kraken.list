@@ -1,5 +1,15 @@
 #Kraken
 
-host-suffix, kraken.com, Kraken
-host-suffix, krak.app, Kraken
-host, kraken.zendesk.com, Kraken
+HOST-SUFFIX,kraken.com,Kraken
+HOST-SUFFIX,kraken.fx,Kraken
+HOST-SUFFIX,krakenfutures.com,Kraken
+HOST-SUFFIX,krakenpro.com,Kraken
+host, kraken.zendesk.com,Kraken
+
+#Krak (Kraken Wallet)
+HOST-SUFFIX,kraken.com,Kraken
+HOST-SUFFIX,krak.app,Kraken
+HOST-SUFFIX,wallet.kraken.com,Kraken
+
+
+
